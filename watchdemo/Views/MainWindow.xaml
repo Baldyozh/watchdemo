@@ -1,0 +1,39 @@
+﻿<Window x:Class="watchdemo.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:watchdemo"
+        mc:Ignorable="d"
+            Title="Окно товаров"
+    WindowStyle="None"
+    WindowState="Maximized"
+    ResizeMode="NoResize">
+    <DockPanel>
+        <Border BorderBrush="Black" BorderThickness="2" DockPanel.Dock="Right" Margin="10">
+
+            <StackPanel DockPanel.Dock="Right" >
+                <TextBlock x:Name="NameBox" FontSize="20" TextAlignment="Right" Margin="10" Width="300" FontWeight="Bold"/>
+
+                <TextBlock x:Name="RoleBox"  FontSize="20" TextAlignment="Right" Margin="10" Width="300" FontWeight="Bold"/>
+
+                <Label Name="SearchLabel" Content="Поиск:" FontSize="20" Width="300" Margin="0,70,0,10"/>
+                <TextBox x:Name="SearchBox" Width="300" FontSize="20" TextChanged="SearchBox_TextChanged"/>
+
+                <RadioButton Content="По возрастанию" FontSize="20" Width="300" Margin="0, 30, 0, 10" x:Name="UpOrder" Checked="UpOrder_Checked"/>
+                <RadioButton Content="По убыванию" FontSize="20" Width="300" Margin="0, 0, 0, 10" x:Name="DownOrder" Checked="DownOrder_Checked"/>
+
+                <ComboBox x:Name="ProviderBox" Width="300" FontSize="20" Margin="0, 30, 0, 10" SelectionChanged="ProviderBox_SelectionChanged"/>
+            </StackPanel>
+        </Border>
+
+        <StackPanel DockPanel.Dock="Bottom">
+            <Button x:Name="AddButton" Width="300" FontSize="20" Content="Добавить" HorizontalAlignment="Center" Margin="20" Click="AddButton_Click"/>
+            <Button x:Name="DeleteButton" Width="300" FontSize="20" Content="Удалить" HorizontalAlignment="Center" Margin="20" Click="DeleteButton_Click"/>
+            <Button x:Name="BackButton" Width="300" FontSize="20" Content="Назад" HorizontalAlignment="Center" Margin="20" Click="BackButton_Click"/>
+        </StackPanel>
+
+
+        <ListBox x:Name="ListBox"  DockPanel.Dock="Top" HorizontalAlignment="Left" MouseDoubleClick="ListBox_MouseDoubleClick"/>
+    </DockPanel>
+</Window>

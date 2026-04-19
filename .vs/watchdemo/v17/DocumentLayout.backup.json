@@ -1,0 +1,216 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Administrator\\source\\repos\\watchdemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{92D9950F-D8FC-44D7-ADAD-AAD7EFAE6F02}|watchdemo\\watchdemo.csproj|c:\\users\\administrator\\source\\repos\\watchdemo\\watchdemo\\controllers\\productcontroller.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{92D9950F-D8FC-44D7-ADAD-AAD7EFAE6F02}|watchdemo\\watchdemo.csproj|solutionrelative:watchdemo\\controllers\\productcontroller.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92D9950F-D8FC-44D7-ADAD-AAD7EFAE6F02}|watchdemo\\watchdemo.csproj|c:\\users\\administrator\\source\\repos\\watchdemo\\watchdemo\\controllers\\productcontroller.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{92D9950F-D8FC-44D7-ADAD-AAD7EFAE6F02}|watchdemo\\watchdemo.csproj|solutionrelative:watchdemo\\controllers\\productcontroller.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92D9950F-D8FC-44D7-ADAD-AAD7EFAE6F02}|watchdemo\\watchdemo.csproj|c:\\users\\administrator\\source\\repos\\watchdemo\\watchdemo\\views\\addeditwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{92D9950F-D8FC-44D7-ADAD-AAD7EFAE6F02}|watchdemo\\watchdemo.csproj|solutionrelative:watchdemo\\views\\addeditwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92D9950F-D8FC-44D7-ADAD-AAD7EFAE6F02}|watchdemo\\watchdemo.csproj|c:\\users\\administrator\\source\\repos\\watchdemo\\watchdemo\\views\\addeditwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{92D9950F-D8FC-44D7-ADAD-AAD7EFAE6F02}|watchdemo\\watchdemo.csproj|solutionrelative:watchdemo\\views\\addeditwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92D9950F-D8FC-44D7-ADAD-AAD7EFAE6F02}|watchdemo\\watchdemo.csproj|c:\\users\\administrator\\source\\repos\\watchdemo\\watchdemo\\views\\authorizationwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{92D9950F-D8FC-44D7-ADAD-AAD7EFAE6F02}|watchdemo\\watchdemo.csproj|solutionrelative:watchdemo\\views\\authorizationwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92D9950F-D8FC-44D7-ADAD-AAD7EFAE6F02}|watchdemo\\watchdemo.csproj|c:\\users\\administrator\\source\\repos\\watchdemo\\watchdemo\\views\\authorizationwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{92D9950F-D8FC-44D7-ADAD-AAD7EFAE6F02}|watchdemo\\watchdemo.csproj|solutionrelative:watchdemo\\views\\authorizationwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92D9950F-D8FC-44D7-ADAD-AAD7EFAE6F02}|watchdemo\\watchdemo.csproj|c:\\users\\administrator\\source\\repos\\watchdemo\\watchdemo\\views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92D9950F-D8FC-44D7-ADAD-AAD7EFAE6F02}|watchdemo\\watchdemo.csproj|solutionrelative:watchdemo\\views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92D9950F-D8FC-44D7-ADAD-AAD7EFAE6F02}|watchdemo\\watchdemo.csproj|c:\\users\\administrator\\source\\repos\\watchdemo\\watchdemo\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{92D9950F-D8FC-44D7-ADAD-AAD7EFAE6F02}|watchdemo\\watchdemo.csproj|solutionrelative:watchdemo\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92D9950F-D8FC-44D7-ADAD-AAD7EFAE6F02}|watchdemo\\watchdemo.csproj|c:\\users\\administrator\\source\\repos\\watchdemo\\watchdemo\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{92D9950F-D8FC-44D7-ADAD-AAD7EFAE6F02}|watchdemo\\watchdemo.csproj|solutionrelative:watchdemo\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92D9950F-D8FC-44D7-ADAD-AAD7EFAE6F02}|watchdemo\\watchdemo.csproj|c:\\users\\administrator\\source\\repos\\watchdemo\\watchdemo\\models\\mycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92D9950F-D8FC-44D7-ADAD-AAD7EFAE6F02}|watchdemo\\watchdemo.csproj|solutionrelative:watchdemo\\models\\mycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92D9950F-D8FC-44D7-ADAD-AAD7EFAE6F02}|watchdemo\\watchdemo.csproj|c:\\users\\administrator\\source\\repos\\watchdemo\\watchdemo\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92D9950F-D8FC-44D7-ADAD-AAD7EFAE6F02}|watchdemo\\watchdemo.csproj|solutionrelative:watchdemo\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductController.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\watchdemo\\watchdemo\\Controllers\\ProductController.xaml.cs",
+              "RelativeDocumentMoniker": "watchdemo\\Controllers\\ProductController.xaml.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\watchdemo\\watchdemo\\Controllers\\ProductController.xaml.cs",
+              "RelativeToolTip": "watchdemo\\Controllers\\ProductController.xaml.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAEEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T08:59:04.905Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductController.xaml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\watchdemo\\watchdemo\\Controllers\\ProductController.xaml",
+              "RelativeDocumentMoniker": "watchdemo\\Controllers\\ProductController.xaml",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\watchdemo\\watchdemo\\Controllers\\ProductController.xaml",
+              "RelativeToolTip": "watchdemo\\Controllers\\ProductController.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-18T04:24:02.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AddEditWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\watchdemo\\watchdemo\\Views\\AddEditWindow.xaml.cs",
+              "RelativeDocumentMoniker": "watchdemo\\Views\\AddEditWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\watchdemo\\watchdemo\\Views\\AddEditWindow.xaml.cs",
+              "RelativeToolTip": "watchdemo\\Views\\AddEditWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAANYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T03:51:18.748Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\watchdemo\\watchdemo\\Views\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "watchdemo\\Views\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\watchdemo\\watchdemo\\Views\\MainWindow.xaml.cs",
+              "RelativeToolTip": "watchdemo\\Views\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAowL8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T03:30:39.085Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthorizationWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\watchdemo\\watchdemo\\Views\\AuthorizationWindow.xaml.cs",
+              "RelativeDocumentMoniker": "watchdemo\\Views\\AuthorizationWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\watchdemo\\watchdemo\\Views\\AuthorizationWindow.xaml.cs",
+              "RelativeToolTip": "watchdemo\\Views\\AuthorizationWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T03:50:08.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthorizationWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\watchdemo\\watchdemo\\Views\\AuthorizationWindow.xaml",
+              "RelativeDocumentMoniker": "watchdemo\\Views\\AuthorizationWindow.xaml",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\watchdemo\\watchdemo\\Views\\AuthorizationWindow.xaml",
+              "RelativeToolTip": "watchdemo\\Views\\AuthorizationWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-18T03:46:43.737Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\watchdemo\\watchdemo\\Views\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "watchdemo\\Views\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\watchdemo\\watchdemo\\Views\\MainWindow.xaml",
+              "RelativeToolTip": "watchdemo\\Views\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-18T03:30:40.181Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AddEditWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\watchdemo\\watchdemo\\Views\\AddEditWindow.xaml",
+              "RelativeDocumentMoniker": "watchdemo\\Views\\AddEditWindow.xaml",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\watchdemo\\watchdemo\\Views\\AddEditWindow.xaml",
+              "RelativeToolTip": "watchdemo\\Views\\AddEditWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-18T03:47:02.975Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\watchdemo\\watchdemo\\App.xaml",
+              "RelativeDocumentMoniker": "watchdemo\\App.xaml",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\watchdemo\\watchdemo\\App.xaml",
+              "RelativeToolTip": "watchdemo\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-18T03:47:04.673Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\watchdemo\\watchdemo\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "watchdemo\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\watchdemo\\watchdemo\\Models\\Product.cs",
+              "RelativeToolTip": "watchdemo\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T03:42:38.689Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MyContext.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\watchdemo\\watchdemo\\Models\\MyContext.cs",
+              "RelativeDocumentMoniker": "watchdemo\\Models\\MyContext.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\watchdemo\\watchdemo\\Models\\MyContext.cs",
+              "RelativeToolTip": "watchdemo\\Models\\MyContext.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAqwJUAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T03:38:55.502Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
