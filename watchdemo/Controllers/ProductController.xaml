@@ -1,0 +1,74 @@
+﻿<UserControl x:Class="watchdemo.ProductController"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:watchdemo"
+             mc:Ignorable="d" 
+                          d:DesignHeight="200" d:DesignWidth="1000">
+    <Border BorderBrush="Black" BorderThickness="2">
+        <Grid Width="1150">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="300"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="200"/>
+            </Grid.ColumnDefinitions>
+            <Border BorderBrush="Black" BorderThickness="1" Grid.Column="0">
+                <StackPanel>
+                    <Image x:Name="ImageBox"/>
+                </StackPanel>
+            </Border>
+
+            <Border BorderBrush="Black" BorderThickness="1" Grid.Column="1">
+                <StackPanel>
+                    <TextBlock FontSize="20" TextWrapping="Wrap">
+                        <Run Name="TypeBox" Text="{Binding Category.Name}"/>
+                        <Run Text="|"/>
+                        <Run x:Name="NameBox" Text="{Binding Name}"/>
+                    </TextBlock>
+
+                    <TextBlock FontSize="20" TextWrapping = "Wrap">
+                        <Run Text="Описание товара:"/>
+                        <Run Name="DescriptionBox" Text="{Binding Description}"/>
+                    </TextBlock>
+
+                    <TextBlock FontSize="20">
+                        <Run Text="Производитель:"/>
+                        <Run Name="ProducerBox" Text="{Binding Producer.Name}"/>
+                    </TextBlock>
+
+                    <TextBlock FontSize="20">
+                        <Run Text="Поставшик:"/>
+                        <Run Name="ProviderBox" Text="{Binding Provider.Name}"/>
+                    </TextBlock>
+
+                    <TextBlock FontSize="20">
+                        <Run Text="Цена:"/>
+                        <Run Name="PriceBox" Text="{Binding Price}"/>
+                        <Run Name="NewPriceBox"/>
+                    </TextBlock>
+
+                    <TextBlock FontSize="20">
+                        <Run Text="единица измерения:"/>
+                        <Run Name="UnitBox" Text="{Binding Unit.Unit1}"/>
+                    </TextBlock>
+
+                    <TextBlock FontSize="20" Name="MainAmountBox">
+                        <Run Text="Количество на складе:"/>
+                        <Run Name="AmountBox" Text="{Binding Amount}"/>
+                    </TextBlock>
+                </StackPanel>
+            </Border>
+
+            <Border BorderBrush="Black" BorderThickness="1" Grid.Column="2" Name="discountBrush">
+                <StackPanel VerticalAlignment="Center">
+                    <TextBlock FontSize="20" VerticalAlignment="Center" HorizontalAlignment="Center" TextAlignment="Center"> 
+                        <Run x:Name="DiscountBox" Text="{Binding Discount}"/>
+                        <Run Text="%"/>
+                    </TextBlock>
+                </StackPanel>
+            </Border>
+
+        </Grid>
+    </Border>
+</UserControl>
